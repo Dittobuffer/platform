@@ -231,4 +231,4 @@ Apache License 2.0. See `LICENSE`.
 
 Copyright (C) Dittobuffer Contributors, chucny, gekkedavi.
 
-Every first-party source file in this repository carries these copyright notices in its header. They must be preserved in all copies, forks and derivative works; removing them violates the GNU GPL v3.0 and copyright law.
+Every first-party source file in this repository carries these copyright notices in its header. They must be preserved in all copies, forks and derivative works; removing them violates the Apache License 2.0 and copyright law.
